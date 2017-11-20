@@ -28,7 +28,11 @@ There is a global data structure for training data.
 * currentSampleCount - the current training sample count.
 * currentFeatureCount - the current training sample count for each feature.
 
-The machine learning process has two global constants, sample sequence range and rare limit. A key is in the sample sequence range if the difference between its sequence and the currentSequence is less than the sample sequence range. A key is called rare if it is out of the sample sequence range and the sum of its featureCount is less than the rare limit.
+The machine learning process has two global constants, sample sequence range and rare limit. 
+
+A key is in the sample sequence range if the difference between its sequence and the currentSequence is less than the sample sequence range. 
+
+A key is called rare if it is out of the sample sequence range and the sum of its featureCount is less than the rare limit.
 
 
 
