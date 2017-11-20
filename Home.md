@@ -1,6 +1,6 @@
 This is a project using statistical model to detect the independent features from a given text input. The project includes a process of machine learning and a process of feature detection.
 
-The machine learning process will collect the effective keys from the training data which has statistical impact on the feature detection. It will use the following data structure keys.
+The machine learning process will collect the **effective keys** from the training data which has **statistical impact** on the feature detection. It will use the following data structure keys.
 
     {
       int keyHashcode;
@@ -30,16 +30,15 @@ There is a global data structure for training data.
 
 The machine learning process has three global constants, **valid sample sequence range**, **rare limit** and **knowledge limit**. 
 
-A key is in the valid sample sequence range if the difference between its sequence and the currentSequence is less than the valid sample sequence range. 
+A key is in the **valid sample sequence range** if the difference between its sequence and the currentSequence is less than the valid sample sequence range. 
 
-A key is called rare if it is out of the valid sample sequence range and the sum of its featureCount is less than the rare limit.
+A key is called **rare** if it is out of the valid sample sequence range and the sum of its featureCount is less than the rare limit.
 
-The knowledge limit is the learning limit of the machine learning process. The process can not remember the key if the difference between the key's sequence and the currentSequence is greater than the knowledge limit.
+The **knowledge limit** is the learning limit of the machine learning process. The process can not remember the key if the difference between the key's sequence and the currentSequence is greater than the knowledge limit.
+
+A key without **statistical impacts** on features if its present does not contribute in the process of feature detection.
 
 The functions of the machine learning process is to collect all feature related statistics about the keys, and remove the rare keys and the keys without statistical impacts on features.
-
-A key without statistical impacts on features if its present does not contribute in the process of feature detection.
-
 
 
 
