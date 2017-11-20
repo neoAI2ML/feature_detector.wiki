@@ -20,11 +20,11 @@ There is a global data structure for training data.
 
     {
       int currentSequence;
-      int totalSampleCount;
-      Map<String, int> totalFeatureCount;
+      int currentSampleCount;
+      Map<String, int> currentFeatureCount;
     }
 
 * currentSequence - the sequence number of the current training sample.
-* totalSampleCount - the current training sample count.
-* totalFeatureCount - the current training sample count for each feature.
+* currentSampleCount - the current training sample count.
+* currentFeatureCount - the current training sample count for each feature.
 
