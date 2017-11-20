@@ -1,4 +1,9 @@
+# Feature Detection
+
 This is a project using statistical model to detect the independent features from a given text input. The project includes a process of machine learning and a process of feature detection.
+
+
+## Machine Learning Process
 
 The machine learning process will collect the **effective keys** from the training data which has **statistical impact** on the feature detection. It will use the following data structure keys.
 
@@ -40,5 +45,5 @@ A key without **statistical impacts** on features if its present does not contri
 
 The functions of the machine learning process is to collect all feature related statistics about the keys, and remove the **rare** keys, the keys without **statistical impacts** on features and the keys out of the **knowledge limit**.
 
-
+## Feature Detection Process
 
