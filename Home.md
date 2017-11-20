@@ -36,6 +36,10 @@ A key is called rare if it is out of the valid sample sequence range and the sum
 
 The knowledge limit is the learning limit of the machine learning process. The process can not remember the key if the difference between the key's sequence and the currentSequence is greater than the knowledge limit.
 
+The functions of the machine learning process is to collect all feature related statistics about the keys, and remove the rare keys and the keys without statistical impacts on features.
+
+A key without statistical impacts on features if its present does not contribute in the process of feature detection.
+
 
 
 
