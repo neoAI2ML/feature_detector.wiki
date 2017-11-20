@@ -11,7 +11,7 @@ The machine learning process will collect the **effective keys** from the traini
     }
 
 * key - a word or a list of consecutive words. 
-* keyHashcode - the hash code of the key. The sizeInWords.
+* keyHashcode - the hash code of the key.
 * sizeInWords - the number of words in the key.
 * sequence - the sequence number of the last training sample which updates the key data.
 * featureCount - the number of times that the key appears in the training sample for each feature.
@@ -34,7 +34,7 @@ A key is in the **valid sample sequence range** if the difference between its se
 
 A key is called **rare** if it is out of the valid sample sequence range and the sum of its featureCount is less than the rare limit.
 
-The **knowledge limit** is the learning limit of the machine learning process. The process can not remember the key if the difference between the key's sequence and the currentSequence is greater than the knowledge limit.
+The **knowledge limit** is the learning limit of the machine learning process. The process can not remember a key if the difference between the key's sequence and the currentSequence is greater than the knowledge limit.
 
 A key without **statistical impacts** on features if its present does not contribute in the process of feature detection.
 
