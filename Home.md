@@ -38,7 +38,7 @@ The **knowledge limit** is the learning limit of the machine learning process. T
 
 A key without **statistical impacts** on features if its present does not contribute in the process of feature detection.
 
-The functions of the machine learning process is to collect all feature related statistics about the keys, and remove the rare keys and the keys without statistical impacts on features.
+The functions of the machine learning process is to collect all feature related statistics about the keys, and remove the **rare** keys, the keys without **statistical impacts** on features and the keys out of the **knowledge limit**.
 
 
 
