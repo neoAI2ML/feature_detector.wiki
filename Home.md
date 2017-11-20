@@ -10,8 +10,8 @@ The machine learning process will collect the effective keys from the training d
       Map<String, int> featureCount;
     }
 
-key - a word or a list of consecutive words. 
-keyHashcode - the hash code of the key. The sizeInWords.
-sizeInWords - the number of words in the key.
-sequence - the sequence number of the last training sample which updates the key data.
-featureCount - the number of times that the key appears in the training data related to the feature.
+* key - a word or a list of consecutive words. 
+* keyHashcode - the hash code of the key. The sizeInWords.
+* sizeInWords - the number of words in the key.
+* sequence - the sequence number of the last training sample which updates the key data.
+* featureCount - the number of times that the key appears in the training data related to the feature.
