@@ -5,7 +5,7 @@ This is a project using statistical model to detect the independent features fro
 
 ## Machine Learning Process
 
-The machine learning process will collect the **effective keys** from the training data which has **statistical impact** on the feature detection. It will use the following data structure keys.
+The machine learning process will collect the **effective keys** from the training data which has **statistical impact** on the feature detection. It will use the following data structure.
 
     {
       int keyHashcode;
