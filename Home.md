@@ -33,7 +33,7 @@ There is a global data structure for training data.
 * currentSampleCount - the current training sample count.
 * currentFeatureCount - the current training sample count for each feature.
 
-The machine learning process has three global constants, **valid sample sequence range**, **rare limit** and **knowledge limit**. 
+The machine learning process has four global constants, **valid sample sequence range**, **rare limit**, **knowledge limit** and **minimum statistical impact**. 
 
 A key is in the **valid sample sequence range** if the difference between its sequence and the currentSequence is less than the valid sample sequence range. 
 
