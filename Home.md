@@ -47,3 +47,6 @@ The functions of the machine learning process is to collect all feature related 
 
 ## Feature Detection Process
 
+The feature detection process first creates a collection of keys as same as what the machine learning process does when it receives a feature detection request. Then the process evaluates the request based on the **keys'** size and statistical data collected during the training session.
+
+The non-existed keys will be evaluated as it does not have **statistical impacts** on the feature detection.
