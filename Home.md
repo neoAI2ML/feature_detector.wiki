@@ -54,60 +54,60 @@ The non-existed keys will be evaluated as it does not have **statistical impacts
 ## Storage For Knowledge
 
 The structure of the storage of the feature detection:  
-{
-  "global": {
-    "mappings": {
-      "GLOBAL": {
-        "properties": {
-          "HAM": {
-            "type": "integer"
-          },
-          "SCAM": {
-            "type": "integer"
-          },
-          "UPDATE_SEQ": {
-            "type": "integer"
-          },
-          "ham": {
-            "type": "long"
-          },
-          "spam": {
-            "type": "long"
+    {
+      "global": {
+        "mappings": {
+          "GLOBAL": {
+            "properties": {
+              "HAM": {
+                "type": "integer"
+              },
+              "SCAM": {
+                "type": "integer"
+              },
+              "UPDATE_SEQ": {
+                "type": "integer"
+              },
+              "ham": {
+                "type": "long"
+              },
+              "spam": {
+                "type": "long"
+              }
+            }
+          }
+        }
+      },
+      "keys": {
+        "mappings": {
+          "KEYS": {
+            "properties": {
+              "HAM": {
+                "type": "integer"
+              },
+              "KEY": {
+                "type": "text"
+              },
+              "KEY_HASHCODE": {
+                "type": "integer"
+              },
+              "KEY_SIZE": {
+                "type": "integer"
+              },
+              "SCAM": {
+                "type": "integer"
+              },
+              "UPDATE_SEQ": {
+                "type": "integer"
+              },
+              "ham": {
+                "type": "long"
+              },
+              "spam": {
+                "type": "long"
+              }
+            }
           }
         }
       }
     }
-  },
-  "keys": {
-    "mappings": {
-      "KEYS": {
-        "properties": {
-          "HAM": {
-            "type": "integer"
-          },
-          "KEY": {
-            "type": "text"
-          },
-          "KEY_HASHCODE": {
-            "type": "integer"
-          },
-          "KEY_SIZE": {
-            "type": "integer"
-          },
-          "SCAM": {
-            "type": "integer"
-          },
-          "UPDATE_SEQ": {
-            "type": "integer"
-          },
-          "ham": {
-            "type": "long"
-          },
-          "spam": {
-            "type": "long"
-          }
-        }
-      }
-    }
-  }
-}
