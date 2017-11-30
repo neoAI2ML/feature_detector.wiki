@@ -53,7 +53,8 @@ The non-existed keys will be evaluated as it does not have **statistical impacts
 
 ## Storage For Knowledge
 
-The structure of the storage of the feature detection:  
+The structure of the storage of the feature detection:
+
     {
       "global": {
         "mappings": {
