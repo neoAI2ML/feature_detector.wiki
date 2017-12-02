@@ -68,12 +68,6 @@ The structure of the storage of the feature detection:
               },
               "UPDATE_SEQ": {
                 "type": "integer"
-              },
-              "ham": {
-                "type": "long"
-              },
-              "spam": {
-                "type": "long"
               }
             }
           }
@@ -100,12 +94,6 @@ The structure of the storage of the feature detection:
               },
               "UPDATE_SEQ": {
                 "type": "integer"
-              },
-              "ham": {
-                "type": "long"
-              },
-              "spam": {
-                "type": "long"
               }
             }
           }
