@@ -53,7 +53,7 @@ The non-existed keys will be evaluated as it does not have **statistical impacts
 
 ## Storage For Knowledge
 
-The structure of the storage of the feature detection:
+The data structure of the feature detection in the Elasticsearch index:
 
     {
       "global": {
