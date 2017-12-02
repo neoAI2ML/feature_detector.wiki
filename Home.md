@@ -60,13 +60,19 @@ The structure of the storage of the feature detection:
         "mappings": {
           "GLOBAL": {
             "properties": {
-              "HAM": {
+             "UPDATE_SEQ": {
                 "type": "integer"
               },
-              "SCAM": {
+              "FEATURE_1": {
                 "type": "integer"
               },
-              "UPDATE_SEQ": {
+              "FEATURE_2": {
+                "type": "integer"
+              },
+              ...
+              ...
+              ...
+              "FEATURE_N": {
                 "type": "integer"
               }
             }
@@ -77,9 +83,6 @@ The structure of the storage of the feature detection:
         "mappings": {
           "KEYS": {
             "properties": {
-              "HAM": {
-                "type": "integer"
-              },
               "KEY": {
                 "type": "text"
               },
@@ -89,10 +92,19 @@ The structure of the storage of the feature detection:
               "KEY_SIZE": {
                 "type": "integer"
               },
-              "SCAM": {
+              "UPDATE_SEQ": {
                 "type": "integer"
               },
-              "UPDATE_SEQ": {
+              "FEATURE_1": {
+                "type": "integer"
+              },
+              "FEATURE_2": {
+                "type": "integer"
+              },
+              ...
+              ...
+              ...
+              "FEATURE_N": {
                 "type": "integer"
               }
             }
