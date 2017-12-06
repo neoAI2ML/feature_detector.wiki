@@ -53,7 +53,7 @@ The non-existed keys will be evaluated as it does not have **statistical impacts
 
 ## Storage For Knowledge
 
-The data structure of the feature detection in the Elasticsearch index:
+The project uses the Elasticsearch 6.0 to store the training result or knowledge. The data structure of the feature detection in the Elasticsearch index:
 
     {
       "global": {
