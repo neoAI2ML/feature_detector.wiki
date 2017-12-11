@@ -1,6 +1,6 @@
 # Feature Detection
 
-This is a project using statistical model to detect the independent features from a given text input. The project includes a process of machine learning and a process of feature detection.
+This is a project using statistical model to detect the disjoint features from a given text input. The project includes a process of machine learning and a process of feature detection.
 
 
 ## Machine Learning Process
