@@ -115,7 +115,7 @@ The project uses the Elasticsearch 6.0 to store the training result or knowledge
 
 ## Questions
 
-There are multiple questions raised in the phase one of this feature detector project.
+There are some questions raised in the phase one of this feature detector project.
 
 * How to handle the multiple features in the training sample which could overlap each other? This means that one training data could include multiple features.
 
