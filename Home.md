@@ -122,3 +122,7 @@ There are some questions raised in the phase one of this feature detector projec
 * What is the relationship between the features and training sample?
 
 * How is the context of a feature which is implicitly included in the context of training sample?
+
+* In terms of machine learning, where is the hypothesis representation of the features?
+
+* In terms of machine learning, what is the function approximation algorithm?
