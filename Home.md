@@ -39,7 +39,7 @@ A key is in the **valid sample sequence range** if the difference between its se
 
 A key is called **rare** if it is out of the valid sample sequence range and the sum of its featureCount is less than the rare limit.
 
-The **knowledge limit** is the learning limit of the machine learning process. The process can not remember a key if the difference between the key's sequence and the currentSequence is greater than the knowledge limit.
+The **knowledge limit** is the learning limit of the machine learning process. The process can not remember a key if the difference between the key's sequence and the currentSequence with a proper adjustment is greater than the knowledge limit.
 
 A key has no **statistical impacts** on features if its present does not contribute in the process of feature detection.
 
